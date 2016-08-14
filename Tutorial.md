@@ -10,7 +10,7 @@ Simply install ```ros-jade-desktop-full``` (http://wiki.ros.org/jade/Installatio
 sudo apt-get install ros-jade-desktop-full qt5-default libqt5svg5-dev
 ```
 
-## How to build the packages (devel branch)
+## How to build the packages
 
 Assuming you already installed ROS, you can simply follow these instruction to build the packages:
 ($CATKIN_WS = \<path-to-your-catkin-workspace\>)
