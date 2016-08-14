@@ -1,9 +1,9 @@
 # Table of Contents 
-[About cs::APEX](#toc_1)
+[About cs::APEX](#about-csapex)
 
-[System Overview](#toc_2)
+[System Overview](#system-overview)
 
-[How-to's and tutorials](#toc_6)
+[How-to's and tutorials](#how-tos--tutorials)
 
 
 ----
