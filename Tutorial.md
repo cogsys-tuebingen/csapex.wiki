@@ -63,6 +63,7 @@ Please feel free to create issues if you find any problems or if you have sugges
 ## How to add custom functionality 
 
 The following tutorials show you how to create a custom package and should best be read in sequence.
+If you don't want to implement the tutorial yourself but just want to see the code, please refer to https://github.com/cogsys-tuebingen/csapex_tutorial.
 
 [How to create a new module](./NewModule)
 
