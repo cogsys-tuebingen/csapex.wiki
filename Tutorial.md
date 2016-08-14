@@ -47,6 +47,18 @@ source $CATKIN_WS/devel/setup.bash
 
 to your `.bashrc`.
 
+## Using the GUI
+
+Start the UI using
+```bash
+rosrun csapex csapex_node
+```
+You will see an empty designer board.
+To load some demonstration examples, open the *Help Center* by pressing *F1* or selecting it from the *Help* menu.
+Then select the *Tutorials* tab in the *Help Center*. Here you can select a few example configurations that show you how to use the UI.
+
+Please feel free to create issues if you find any problems or if you have suggestions how to improve the interface.
+
 
 ## How to add custom functionality 
 
