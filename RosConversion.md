@@ -29,7 +29,7 @@ Now change the `CMakeLists.txt` to match the following:
 ```cmake
 find_package(catkin REQUIRED COMPONENTS
   csapex
-  csapex_vision
+  csapex_opencv
   csapex_ros
   message_generation
 )
