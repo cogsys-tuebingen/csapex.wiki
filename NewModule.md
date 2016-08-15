@@ -25,10 +25,10 @@ We are now creating a new package called `csapex_tutorial`:
 
 ```sh
 $ cd plugins
-$ catkin_create_pkg csapex_tutorial csapex csapex_vision
+$ catkin_create_pkg csapex_tutorial csapex csapex_opencv
 ```
 
-Which tells catkin that our package is dependent upon `csapex` and `csapex_vision` (for image message support) and will produce output like
+Which tells catkin that our package is dependent upon `csapex` and `csapex_opencv` (for image message support) and will produce output like
 
 ```
 Created file csapex_tutorial/CMakeLists.txt
