@@ -76,7 +76,7 @@ Next we have to export the header files and library for dependent packages by ch
 catkin_package(
 #  INCLUDE_DIRS include
 #  LIBRARIES csapex_tutorial
-#  CATKIN_DEPENDS csapex csapex_vision
+#  CATKIN_DEPENDS csapex csapex_opencv
 #  DEPENDS system_lib
 )
 ```
@@ -87,7 +87,7 @@ to
 catkin_package(
    INCLUDE_DIRS include
    LIBRARIES csapex_tutorial
-#  CATKIN_DEPENDS csapex csapex_vision
+#  CATKIN_DEPENDS csapex csapex_opencv
 #  DEPENDS system_lib
 )
 ```
@@ -201,7 +201,7 @@ For example, let us publish a `TutorialMessage` in our node from the last tutori
 #include <csapex/model/node.h>
 #include <csapex/csapex_fwd.h>
 #include <csapex/model/node_modifier.h>
-#include <csapex_vision/cv_mat_message.h>
+#include <csapex_opencv/cv_mat_message.h>
 #include <csapex/msg/io.h>
 #include <csapex/param/parameter_factory.h>
 #include <csapex_tutorial/tutorial_message.h>
