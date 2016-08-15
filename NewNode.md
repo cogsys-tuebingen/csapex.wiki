@@ -147,7 +147,7 @@ Next we register inputs and outputs and process messages received from them:
 #include <csapex/model/node.h>
 #include <csapex/csapex_fwd.h>
 #include <csapex/model/node_modifier.h>
-#include <csapex_vision/cv_mat_message.h>
+#include <csapex_opencv/cv_mat_message.h>
 #include <csapex/msg/io.h>
 
 /// SYSTEM
@@ -224,7 +224,7 @@ For this we add a ```SetParameter```. This is a little overkill since there are 
 #include <csapex/model/node.h>
 #include <csapex/csapex_fwd.h>
 #include <csapex/model/node_modifier.h>
-#include <csapex_vision/cv_mat_message.h>
+#include <csapex_opencv/cv_mat_message.h>
 #include <csapex/msg/io.h>
 #include <csapex/param/parameter_factory.h>
 
