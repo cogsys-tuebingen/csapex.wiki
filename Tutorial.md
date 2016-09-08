@@ -28,6 +28,7 @@ mkdir libs
 cd libs
 git clone https://github.com/cogsys-tuebingen/cslibs_vision.git
 git clone https://github.com/cogsys-tuebingen/cslibs_threadpool.git
+git clone https://github.com/cogsys-tuebingen/cslibs_kdtree.git
 git clone https://github.com/cogsys-tuebingen/cslibs_laser_processing.git
 git clone https://github.com/cogsys-tuebingen/cslibs_jcppsocket.git
 
