@@ -7,7 +7,7 @@ Simply install ```ros-jade-desktop-full``` (http://wiki.ros.org/jade/Installatio
 
 
 ```bash
-sudo apt-get install ros-jade-desktop-full qt5-default libqt5svg5-dev
+sudo apt-get install ros-jade-desktop-full qt5-default libqt5svg5-dev git subversion 
 ```
 
 ## How to build the packages
