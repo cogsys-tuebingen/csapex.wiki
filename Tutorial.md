@@ -27,12 +27,12 @@ cd ..
 mkdir libs
 cd libs
 git clone https://github.com/cogsys-tuebingen/cslibs_vision.git
-git clone https://github.com/cogsys-tuebingen/cslibs_threadpool.git
-git clone https://github.com/cogsys-tuebingen/cslibs_kdtree.git
 git clone https://github.com/cogsys-tuebingen/cslibs_laser_processing.git
-git clone https://github.com/cogsys-tuebingen/cslibs_jcppsocket.git
+git clone https://github.com/cogsys-tuebingen/cslibs_arff.git
+git clone https://github.com/cogsys-tuebingen/cslibs_indexed_storage.git 
 
 cd $CATKIN_WS
+rosdep install -y -r -i --from-paths src
 
 source /opt/ros/jade/setup.bash
 catkin_make
